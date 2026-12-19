@@ -94,27 +94,31 @@ print ("--------------------------------------------------------------------");
 // Challenge: Make sure your program handles an empty list safely.
 
 print ("task 04 :");
-List<double> marks = [15, 30, 50, 80, 95, 67, 89];
+List<double>? marks = [15, 30, 50, 80, 95, 67, 89];
 task04.calculations calc = task04.calculations(marks);
-// print(task04.calculateAverage(marks));
+print(calc.getHighestMark);
+print(calc.getLowestMark);
 print(double.parse(calc.calculateAverage().toStringAsFixed(3)));
-// clac.countPassedStudents;
 print(calc.countPassedStudents(marks));
 print ("--------------------------------------------------------------------");
 
+// Task 5: Number Processor
+// Create a program that processes a list of numbers using different operations.
+// Requirements:
+// 1. Create a function called doubleNumber that accepts an integer and returns its double.
+// 2. Create a function called squareNumber that accepts an integer and returns its square.
+// 3. Create a function called processNumbers that accepts:
+//    * A list of integers.
+//    * Another function that accepts an integer and returns an integer.
+// 4. Inside processNumbers, apply the received function to every number and return a new list containing the results.
+// 5. Test processNumbers using both doubleNumber and squareNumber.
+// Example:
+// List<int> numbers = [1, 2, 3, 4, 5];
+// // Expected results:
+// [2, 4, 6, 8, 10]
+
+// [1, 4, 9, 16, 25]
+// Challenge: Write one of your processing functions using Dart's arrow-function syntax.
 
 
 }
-
-// ignore: camel_case_types
-// class calculateAverage{
-//   List<double> marks;
-//   calculateAverage(this.marks);
-
-//   double get getHighestMark => marks.reduce(max);
-//   double get getLowestMark => marks.reduce(min);
-  
-//   // double highest = marks.reduce(max);
-//   // return marks.reduce(max);
-//   // return marks.reduce((a, b) => a + b);
-// }
