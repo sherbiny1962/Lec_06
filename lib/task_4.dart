@@ -15,7 +15,8 @@ class calculations{
   }
   
   int? countPassedStudents(List<double>? marks){
-    List<double>? passedStudents = (marks == null || marks!.isEmpty) ? null : marks.where((marks) => marks >= 50).toList();
+    List<double>? passedStudents = (marks == null || marks.isEmpty) ? null : 
+                                    marks.where((marks) => marks >= 50).toList();
     return passedStudents?.length;
   }
 

@@ -4,6 +4,7 @@ import 'package:lec_6/task_1.dart' as task01;
 import 'package:lec_6/task_3.dart' as task03;
 import 'package:lec_6/task_2.dart' as task02;
 import 'package:lec_6/task_4.dart' as task04;
+import 'package:lec_6/task_5.dart' as task05;
 
 // import 'dart:math';
 
@@ -98,7 +99,7 @@ List<double>? marks = [15, 30, 50, 80, 95, 67, 89];
 task04.calculations calc = task04.calculations(marks);
 print(calc.getHighestMark);
 print(calc.getLowestMark);
-print(double.parse(calc.calculateAverage().toStringAsFixed(3)));
+print(double.parse((calc.calculateAverage() ?? 0).toStringAsFixed(3)));
 print(calc.countPassedStudents(marks));
 print ("--------------------------------------------------------------------");
 
@@ -110,7 +111,8 @@ print ("--------------------------------------------------------------------");
 // 3. Create a function called processNumbers that accepts:
 //    * A list of integers.
 //    * Another function that accepts an integer and returns an integer.
-// 4. Inside processNumbers, apply the received function to every number and return a new list containing the results.
+// 4. Inside processNumbers, apply the received function to every number and 
+//    return a new list containing the results.
 // 5. Test processNumbers using both doubleNumber and squareNumber.
 // Example:
 // List<int> numbers = [1, 2, 3, 4, 5];
@@ -120,5 +122,37 @@ print ("--------------------------------------------------------------------");
 // [1, 4, 9, 16, 25]
 // Challenge: Write one of your processing functions using Dart's arrow-function syntax.
 
+print ("task 05 :");
+List<int> numbers = [5, 2, 6, 3, 8, 19, 55];
+print(task05.processDoubleNumbers(numbers));
+print(task05.processSquareNumbers(numbers));
+print ("--------------------------------------------------------------------");
+
+// Task 6: Student Class
+// Create a class called Student.
+// Requirements:
+// 1. Add the following properties:
+//    * Name
+//    * Age
+//    * Grade 
+//    * Create a constructor that initializes all three properties.
+// 2. In main(), create at least three different student objects.
+// 3. Print the information of each student by accessing their properties directly.
+
+print ("task 06 :");
+
+
+print ("--------------------------------------------------------------------");
+
+// Task 7: Product Inventory
+// Create a class called Product.
+// Requirements:
+// 1. Add the following properties:
+//    * name 
+//    * price 
+//    * quantity 
+//    * category 
+// 2. Create a constructor using named parameters.
+// 3. Make name, price, and quantity required.
 
 }
