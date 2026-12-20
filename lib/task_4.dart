@@ -2,9 +2,9 @@
 // Task 4:
 import 'dart:math';
 
-class calculations{
+class Calculations{
   List<double>? marks;
-  calculations(this.marks);
+  Calculations(this.marks);
 
   double? get getHighestMark =>  (marks == null || marks!.isEmpty) ? null : marks!.reduce(max);
   double? get getLowestMark => (marks == null || marks!.isEmpty) ? null : marks!.reduce(min);

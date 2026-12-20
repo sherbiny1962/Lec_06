@@ -111,11 +111,18 @@ void main() {
 
   print("task 04 :");
   List<double>? marks = [15, 30, 50, 80, 95, 67, 89];
-  task04.calculations calc = task04.calculations(marks);
+  List<double>? markEmpty;
+  task04.Calculations calc = task04.Calculations(marks);
   print(calc.getHighestMark);
   print(calc.getLowestMark);
   print(double.parse((calc.calculateAverage() ?? 0).toStringAsFixed(3)));
   print(calc.countPassedStudents(marks));
+  print("--  Empty List  ----");
+  task04.Calculations calcEmpty = task04.Calculations(markEmpty);
+  print(calcEmpty.getHighestMark);
+  print(calcEmpty.getLowestMark);
+  print(double.parse((calcEmpty.calculateAverage() ?? 0).toStringAsFixed(3)));
+  print(calcEmpty.countPassedStudents(markEmpty));
   print("--------------------------------------------------------------------");
 
   // Task 5: Number Processor
@@ -133,7 +140,6 @@ void main() {
   // List<int> numbers = [1, 2, 3, 4, 5];
   // // Expected results:
   // [2, 4, 6, 8, 10]
-
   // [1, 4, 9, 16, 25]
   // Challenge: Write one of your processing functions using Dart's arrow-function syntax.
 
