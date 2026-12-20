@@ -1,16 +1,17 @@
 
 class Product {
-  // String name;
-  // double price;
-  // int quantity;
+  String? name;
+  double? price;
+  int? quantity;
+  String? category;
   Product({
-    required String name,
-    required double price,
-    required int quantity,
-    String? category = 'General',
+    required String this.name,
+    required double this.price,
+    required int this.quantity,
+    String this.category = 'General',
   });
 
   void printInfo() {
-    // print('name : $name, price : $price, quantity : $quantity, category : $category');
+    print('name : $name, price : $price, quantity : $quantity, category : $category');
   }
 }

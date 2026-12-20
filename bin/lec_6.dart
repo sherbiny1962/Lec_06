@@ -178,4 +178,11 @@ void main() {
   // 5. In main(), create at least three product objects.
   // 6. Print each product's information by accessing its properties directly.
 
+  task07.Product product1 = task07.Product(name: 'grinding machine', price: 45.35, quantity: 5, category: 'tools');
+  task07.Product product2 = task07.Product(name: 'T shert', price: 119.36, quantity: 3);
+  task07.Product product3 = task07.Product(name: 'hate', price: 9.214, quantity: 8);
+  product1.printInfo();
+  product2.printInfo();
+  product3.printInfo();
+
 }
