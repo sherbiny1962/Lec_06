@@ -117,6 +117,7 @@ void main() {
   print(calc.getLowestMark);
   print(double.parse((calc.calculateAverage() ?? 0).toStringAsFixed(3)));
   print(calc.countPassedStudents(marks));
+
   print("--  Empty List  ----");
   task04.Calculations calcEmpty = task04.Calculations(markEmpty);
   print(calcEmpty.getHighestMark);
@@ -167,7 +168,6 @@ void main() {
   student1.printInfo();
   student2.printInfo();
   student3.printInfo();
-
   print("--------------------------------------------------------------------");
 
   // Task 7: Product Inventory
@@ -184,6 +184,7 @@ void main() {
   // 5. In main(), create at least three product objects.
   // 6. Print each product's information by accessing its properties directly.
 
+  print("task 07 :");
   task07.Product product1 = task07.Product(name: 'grinding machine', price: 45.35, quantity: 5, category: 'tools');
   task07.Product product2 = task07.Product(name: 'T shert', price: 119.36, quantity: 3);
   task07.Product product3 = task07.Product(name: 'hate', price: 9.214, quantity: 8);

@@ -1,4 +1,5 @@
 
+// Task 7:
 class Product {
   String? name;
   double? price;
@@ -15,3 +16,4 @@ class Product {
     print('name : $name, price : $price, quantity : $quantity, category : $category');
   }
 }
+// -------------------------------------------------------------------
