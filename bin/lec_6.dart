@@ -39,7 +39,6 @@ void main() {
   // 6. Test all four functions by calling them from main().
 
   print("task 02 :");
-  double? s1 = 2, s2, s3 = 2.335466;
   void resultPrint(double? s1, double? s2) {
     print(
       'addition of $s1 & $s2 : ${double.parse((task02.add(s1, s2) ?? 0).toStringAsFixed(3))}',
@@ -55,6 +54,7 @@ void main() {
     );
   }
 
+  double? s1 = 2, s2, s3 = 2.335466;
   resultPrint(s1, s3);
   print('');
   resultPrint(s1, s2);
@@ -76,17 +76,6 @@ void main() {
   // 2. Calculate the tax.
   // 3. Return the final price after applying both.
   // Call the function several times using different combinations of arguments.
-  // Example calls:
-  // calculateTotal(subtotal: 1000);
-  // calculateTotal(
-  //   subtotal: 1000,
-  //   discount: 10,
-  // );
-  // calculateTotal(
-  //   subtotal: 1000,
-  //   discount: 10,
-  //   tax: 14,
-  // );
 
   print("task 03 :");
   print(task03.calculateTotal(subTotal: 1000));
@@ -137,12 +126,6 @@ void main() {
   // 4. Inside processNumbers, apply the received function to every number and
   //    return a new list containing the results.
   // 5. Test processNumbers using both doubleNumber and squareNumber.
-  // Example:
-  // List<int> numbers = [1, 2, 3, 4, 5];
-  // // Expected results:
-  // [2, 4, 6, 8, 10]
-  // [1, 4, 9, 16, 25]
-  // Challenge: Write one of your processing functions using Dart's arrow-function syntax.
 
   print("task 05 :");
   List<int> numbers = [5, 2, 6, 3, 8, 19, 55];
